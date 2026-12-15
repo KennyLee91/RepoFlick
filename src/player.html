@@ -1,0 +1,64 @@
+<button id="launch"><i data-icon="mark"></i>Demo mode</button>
+<dialog id="player" aria-label="RepoFlick">
+  <header>
+    <div class="brand"><i data-icon="mark"></i>RepoFlick</div>
+    <div id="source"></div>
+    <div class="spacer"></div>
+    <button id="blind" aria-pressed="false"><i data-icon="eye"></i><span>Blind mode</span></button>
+    <button id="close" title="Close (Esc)" aria-label="Close"><i data-icon="close"></i></button>
+  </header>
+  <div class="layout">
+    <main>
+      <div id="frame">
+        <div id="screen"></div>
+        <div id="message" role="status"><i data-icon="mark"></i><strong></strong><span></span><button id="retry">Retry</button></div>
+        <div class="bar">
+          <button id="pause" title="Pause / play (Space)" aria-label="Pause / play"></button>
+          <span id="kind"></span>
+          <div class="spacer"></div>
+          <div id="gallery">
+            <button id="left" title="Previous media (←)" aria-label="Previous media"><i data-icon="left"></i></button>
+            <span id="position"></span>
+            <button id="right" title="Next media (→)" aria-label="Next media"><i data-icon="right"></i></button>
+          </div>
+          <button id="expand" title="Toggle theater mode (F)" aria-label="Toggle theater mode"><i data-icon="expand"></i></button>
+        </div>
+      </div>
+      <section>
+        <div class="details">
+          <div id="meta"></div>
+          <h1 id="name" dir="auto"></h1>
+          <p id="description" dir="auto"></p>
+        </div>
+        <div class="actions">
+          <button id="reveal">Reveal project</button>
+          <button id="save" title="Save locally (S)"><i data-icon="save"></i><span>Save</span></button>
+          <a id="repo" target="_blank" rel="noopener noreferrer" title="Open repository (Enter)">View repo<i data-icon="arrow"></i></a>
+        </div>
+      </section>
+    </main>
+    <aside>
+      <div class="tabs">
+        <button id="list">Playlist <span></span></button>
+        <button id="saved">Saved <span></span></button>
+      </div>
+      <div id="filter">
+        <input id="query" type="search" autocomplete="off" aria-label="Find a project" placeholder="Find a project">
+        <span id="matches"></span>
+      </div>
+      <nav aria-label="Repositories"></nav>
+      <div class="step">
+        <button id="prev" title="Previous project (↑)" aria-label="Previous project"><i data-icon="up"></i></button>
+        <span id="count"></span>
+        <button id="next" title="Next project (↓)" aria-label="Next project"><i data-icon="down"></i></button>
+      </div>
+    </aside>
+  </div>
+  <footer>
+    <span><kbd>↑</kbd><kbd>↓</kbd> Projects</span>
+    <span><kbd>←</kbd><kbd>→</kbd> Media</span>
+    <span><kbd>S</kbd> Save locally</span>
+    <span><kbd>↵</kbd> Open repo</span>
+    <span><kbd>Esc</kbd> Close</span>
+  </footer>
+</dialog>
