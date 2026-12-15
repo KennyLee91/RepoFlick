@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="RepoFlick">
+  <rect width="64" height="64" rx="16" fill="#111317"/>
+  <path transform="translate(3.5 6) scale(2.15)" fill="#bcf970" d="M3 17 8 4h4L7 17zm6 3L15 4l8 8z"/>
+</svg>
