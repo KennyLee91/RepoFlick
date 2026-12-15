@@ -1,0 +1,18 @@
+{
+  "name": "repoflick",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "npm run build && node test/extension.mjs",
+    "test:live": "npm run build && node test/extension.mjs --live"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "playwright-core": "^1.66.0",
+    "typescript": "^5.9.3"
+  }
+}

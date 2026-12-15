@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "116",
+  "name": "RepoFlick – Demo mode for GitHub",
+  "version": "0.1.0",
+  "description": "Browse real README videos, GIFs and screenshots from GitHub Trending, repository searches and Awesome lists.",
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["https://github.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
